@@ -45,18 +45,78 @@
       </a>
 
       <nav class="main-nav" aria-label="Primary">
-        <ul class="main-nav__list">
-          <li><a class="main-nav__link" href="index.html">Home</a></li>
-          <li><a class="main-nav__link" href="about.html">About</a></li>
-          <li><a class="main-nav__link" href="classes.html">Classes</a></li>
-            <li><a class="main-nav__link" href="fitness-tools.html">Fitness Tools</a></li>
-          <li><a class="main-nav__link" href="trainers.html">Trainers</a></li>
-          <li><a class="main-nav__link" href="membership.html">Membership</a></li>
-          <li><a class="main-nav__link" href="gallery.html">Gallery</a></li>
-          <li><a class="main-nav__link" href="blog.html">Blog</a></li>
-          <li><a class="main-nav__link" href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
+          <ul class="main-nav__list">
+            <li><a class="main-nav__link" href="index.html">Home</a></li>
+
+            <li class="main-nav__item has-dropdown">
+              <button
+                type="button"
+                class="main-nav__link main-nav__trigger"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="nav-training"
+              >
+                Training <svg class="chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <ul class="dropdown" id="nav-training">
+                <li>
+                  <a class="dropdown__link" href="classes.html">
+                    <span class="dropdown__title">Classes</span>
+                    <span class="dropdown__desc">Group sessions for every level</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown__link" href="trainers.html">
+                    <span class="dropdown__title">Trainers</span>
+                    <span class="dropdown__desc">Meet the coaches behind IronForge</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown__link" href="fitness-tools.html">
+                    <span class="dropdown__title">Fitness Tools</span>
+                    <span class="dropdown__desc">BMI, calories and workout planner</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li><a class="main-nav__link" href="membership.html">Membership</a></li>
+
+            <li class="main-nav__item has-dropdown">
+              <button
+                type="button"
+                class="main-nav__link main-nav__trigger"
+                aria-expanded="false"
+                aria-haspopup="true"
+                aria-controls="nav-about"
+              >
+                About <svg class="chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <ul class="dropdown" id="nav-about">
+                <li>
+                  <a class="dropdown__link" href="about.html">
+                    <span class="dropdown__title">About Us</span>
+                    <span class="dropdown__desc">Our story and what we stand for</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown__link" href="gallery.html">
+                    <span class="dropdown__title">Gallery</span>
+                    <span class="dropdown__desc">A look inside the gym</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown__link" href="blog.html">
+                    <span class="dropdown__title">Blog</span>
+                    <span class="dropdown__desc">Training, nutrition and recovery tips</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+
+            <li><a class="main-nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
 
       <div class="header-actions">
         <a href="membership.html" class="btn btn--primary btn--sm">Join Now</a>
@@ -67,25 +127,56 @@
     </div>
   </header>
 
-  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile menu">
-    <div class="mobile-menu__top">
-      <a href="index.html" class="brand">
-        <span class="brand__mark" aria-hidden="true">IF</span>
-        <span data-gym-text="shortName">IronForge</span>
-      </a>
-      <button class="mobile-menu__close" aria-label="Close menu">&times;</button>
-    </div>
-    <ul class="mobile-menu__list">
+  <div
+      class="mobile-menu"
+      id="mobile-menu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile menu"
+    >
+      <ul class="mobile-menu__list">
         <li><a class="mobile-menu__link" href="index.html">Home</a></li>
-        <li><a class="mobile-menu__link" href="about.html">About</a></li>
-        <li><a class="mobile-menu__link" href="classes.html">Classes</a></li>
-        <li><a class="mobile-menu__link" href="fitness-tools.html">Fitness Tools</a></li>
-        <li><a class="mobile-menu__link" href="trainers.html">Trainers</a></li>
+
+        <li class="mobile-menu__group">
+          <button
+            type="button"
+            class="mobile-menu__link mobile-menu__toggle"
+            aria-expanded="false"
+            aria-controls="mm-training"
+          >
+            Training <svg class="chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mobile-menu__sub" id="mm-training">
+            <ul>
+              <li><a class="mobile-menu__sublink" href="classes.html">Classes</a></li>
+              <li><a class="mobile-menu__sublink" href="trainers.html">Trainers</a></li>
+              <li><a class="mobile-menu__sublink" href="fitness-tools.html">Fitness Tools</a></li>
+            </ul>
+          </div>
+        </li>
+
         <li><a class="mobile-menu__link" href="membership.html">Membership</a></li>
-        <li><a class="mobile-menu__link" href="gallery.html">Gallery</a></li>
-        <li><a class="mobile-menu__link" href="blog.html">Blog</a></li>
+
+        <li class="mobile-menu__group">
+          <button
+            type="button"
+            class="mobile-menu__link mobile-menu__toggle"
+            aria-expanded="false"
+            aria-controls="mm-about"
+          >
+            About <svg class="chev" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="mobile-menu__sub" id="mm-about">
+            <ul>
+              <li><a class="mobile-menu__sublink" href="about.html">About Us</a></li>
+              <li><a class="mobile-menu__sublink" href="gallery.html">Gallery</a></li>
+              <li><a class="mobile-menu__sublink" href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+        </li>
+
         <li><a class="mobile-menu__link" href="contact.html">Contact</a></li>
-    </ul>
+      </ul>
     <div class="mobile-menu__actions">
       <a href="membership.html" class="btn btn--primary btn--block">Join Now</a>
       <a href="" data-gym-href="whatsappMessage" class="btn btn--whatsapp btn--block" target="_blank" rel="noopener">Chat on WhatsApp</a>

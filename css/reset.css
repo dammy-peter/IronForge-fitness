@@ -19,3 +19,14 @@ a { color: inherit; text-decoration: none; }
 ul, ol { list-style: none; }
 table { border-collapse: collapse; width: 100%; }
 h1, h2, h3, h4, h5, h6 { font-weight: inherit; overflow-wrap: break-word; }
+
+/* No blue/grey flash when tapping links and buttons on touch devices */
+* { -webkit-tap-highlight-color: transparent; }
+a, button, [role="button"], summary, label { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button, .btn, .nav-toggle, .main-nav__link, .mobile-menu__link, .mobile-menu__sublink, .dropdown__link, .brand {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+/* Mouse/touch focus shows no ring; keyboard focus (focus-visible) still does */
+a:focus:not(:focus-visible), button:focus:not(:focus-visible) { outline: none; }
